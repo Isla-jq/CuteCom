@@ -31,6 +31,7 @@
 #include <algorithm>
 #include <iterator>
 #include <map>
+#include "qpainterpath.h"
 
 namespace popup_widget
 {
